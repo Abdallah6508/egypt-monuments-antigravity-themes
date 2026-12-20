@@ -1,0 +1,57 @@
+{
+    "id":  "egypt-abu-simbel-dawn",
+    "label":  "Aswan — Abu Simbel First Light",
+    "mode":  "dark",
+    "seeds":  {
+                  "background":  "#13121B",
+                  "foreground":  "#F1EEF5",
+                  "primary":  "#E69B6A",
+                  "primaryForeground":  "#13121B",
+                  "codeForeground":  "#F0BD96",
+                  "sidebar":  "#0E0D14",
+                  "card":  "#1F1D2C",
+                  "homeGlow":  "#E69B6A2E",
+                  "border":  "#929ED624",
+                  "cardBorder":  "#E69B6A33",
+                  "link":  "#8FAFF2",
+                  "success":  "#72D5A2",
+                  "warning":  "#EEC268",
+                  "error":  "#F07A82",
+                  "sidebarStrong":  "#09090F",
+                  "cardStrong":  "#2A273B",
+                  "borderStrong":  "#929ED64A",
+                  "cardBorderStrong":  "#E69B6A5E"
+              },
+    "syntax":  {
+                   "comment":  "#9793B0",
+                   "punctuation":  "#B8B4CC",
+                   "property":  "#96B4F4",
+                   "deleted":  "#F07A82",
+                   "inserted":  "#72D5A2",
+                   "tag":  "#E69B6A",
+                   "constant":  "#F2DA88",
+                   "number":  "#EE8E8C",
+                   "string":  "#84D8AC",
+                   "attrName":  "#C4A4F2",
+                   "builtin":  "#8FAFF2",
+                   "operator":  "#CCC9DC",
+                   "variable":  "#F1EEF5",
+                   "attrValue":  "#84D8AC",
+                   "keyword":  "#EB9F74",
+                   "function":  "#F2D29A",
+                   "className":  "#8ECAEF",
+                   "regex":  "#EE86B4"
+               },
+    "wallpapers":  {
+                       "home":  {
+                                    "src":  "assets/egypt-abu-simbel-dawn.jpg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.94
+                                },
+                       "chat":  {
+                                    "src":  "assets/egypt-abu-simbel-dawn.jpg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.22
+                                }
+                   }
+}

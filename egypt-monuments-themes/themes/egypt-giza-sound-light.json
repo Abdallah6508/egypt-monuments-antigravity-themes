@@ -1,0 +1,57 @@
+{
+    "id":  "egypt-giza-sound-light",
+    "label":  "Giza — Sphinx Sound \u0026 Light",
+    "mode":  "dark",
+    "seeds":  {
+                  "background":  "#0E1117",
+                  "foreground":  "#F0F2F5",
+                  "primary":  "#52D0CE",
+                  "primaryForeground":  "#0E1117",
+                  "codeForeground":  "#ECC176",
+                  "sidebar":  "#090C11",
+                  "card":  "#191E29",
+                  "homeGlow":  "#52D0CE2E",
+                  "border":  "#52D0CE24",
+                  "cardBorder":  "#52D0CE33",
+                  "link":  "#A594F5",
+                  "success":  "#6ED8A8",
+                  "warning":  "#F0BE60",
+                  "error":  "#F27B86",
+                  "sidebarStrong":  "#06080C",
+                  "cardStrong":  "#222938",
+                  "borderStrong":  "#52D0CE4A",
+                  "cardBorderStrong":  "#52D0CE5E"
+              },
+    "syntax":  {
+                   "comment":  "#8E94AC",
+                   "punctuation":  "#B2B8CC",
+                   "property":  "#7ADAE6",
+                   "deleted":  "#F27B86",
+                   "inserted":  "#6ED8A8",
+                   "tag":  "#52D0CE",
+                   "constant":  "#F3CB76",
+                   "number":  "#F09978",
+                   "string":  "#7CE0B6",
+                   "attrName":  "#B59EF7",
+                   "builtin":  "#7BC0F0",
+                   "operator":  "#CBD0E0",
+                   "variable":  "#F0F2F5",
+                   "attrValue":  "#7CE0B6",
+                   "keyword":  "#B298F8",
+                   "function":  "#F0C36E",
+                   "className":  "#70DDD4",
+                   "regex":  "#F28CB8"
+               },
+    "wallpapers":  {
+                       "home":  {
+                                    "src":  "assets/egypt-giza-sound-light.jpg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.94
+                                },
+                       "chat":  {
+                                    "src":  "assets/egypt-giza-sound-light.jpg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.22
+                                }
+                   }
+}

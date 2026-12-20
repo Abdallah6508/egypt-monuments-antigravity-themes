@@ -1,0 +1,57 @@
+{
+    "id":  "egypt-kharga-hibis-oasis",
+    "label":  "Kharga — Hibis Oasis Sunlight",
+    "mode":  "light",
+    "seeds":  {
+                  "background":  "#F5F1E8",
+                  "foreground":  "#242018",
+                  "primary":  "#8F591E",
+                  "primaryForeground":  "#FAF8F4",
+                  "codeForeground":  "#2A6E47",
+                  "sidebar":  "#EDE7DA",
+                  "card":  "#FBF9F4",
+                  "homeGlow":  "#8F591E22",
+                  "border":  "#2420181C",
+                  "cardBorder":  "#8F591E29",
+                  "link":  "#20618A",
+                  "success":  "#257046",
+                  "warning":  "#8A560E",
+                  "error":  "#A92B23",
+                  "sidebarStrong":  "#E4DCCB",
+                  "cardStrong":  "#FFFFFF",
+                  "borderStrong":  "#24201838",
+                  "cardBorderStrong":  "#8F591E4D"
+              },
+    "syntax":  {
+                   "comment":  "#6F6758",
+                   "punctuation":  "#5D5649",
+                   "property":  "#20618A",
+                   "deleted":  "#A92B23",
+                   "inserted":  "#257046",
+                   "tag":  "#8F591E",
+                   "constant":  "#685E12",
+                   "number":  "#9A2230",
+                   "string":  "#2A6E47",
+                   "attrName":  "#36468C",
+                   "builtin":  "#20618A",
+                   "operator":  "#554E42",
+                   "variable":  "#242018",
+                   "attrValue":  "#2A6E47",
+                   "keyword":  "#88501A",
+                   "function":  "#1F6262",
+                   "className":  "#7A4B1E",
+                   "regex":  "#962452"
+               },
+    "wallpapers":  {
+                       "home":  {
+                                    "src":  "assets/egypt-kharga-hibis-oasis.jpg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.94
+                                },
+                       "chat":  {
+                                    "src":  "assets/egypt-kharga-hibis-oasis.jpg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.22
+                                }
+                   }
+}

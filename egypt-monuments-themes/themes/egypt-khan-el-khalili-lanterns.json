@@ -1,0 +1,57 @@
+{
+    "id":  "egypt-khan-el-khalili-lanterns",
+    "label":  "Cairo — Al-Muizz \u0026 Lanterns",
+    "mode":  "dark",
+    "seeds":  {
+                  "background":  "#14100C",
+                  "foreground":  "#F4EFE9",
+                  "primary":  "#EEA94A",
+                  "primaryForeground":  "#14100C",
+                  "codeForeground":  "#6AD69A",
+                  "sidebar":  "#0E0B08",
+                  "card":  "#221B14",
+                  "homeGlow":  "#EEA94A2E",
+                  "border":  "#EEA94A24",
+                  "cardBorder":  "#EEA94A33",
+                  "link":  "#82B2EC",
+                  "success":  "#62D492",
+                  "warning":  "#F2C45E",
+                  "error":  "#EF7A74",
+                  "sidebarStrong":  "#0A0805",
+                  "cardStrong":  "#2E241B",
+                  "borderStrong":  "#EEA94A4A",
+                  "cardBorderStrong":  "#EEA94A5E"
+              },
+    "syntax":  {
+                   "comment":  "#A9947E",
+                   "punctuation":  "#C4B4A2",
+                   "property":  "#8AB8EE",
+                   "deleted":  "#EF7A74",
+                   "inserted":  "#62D492",
+                   "tag":  "#EEA94A",
+                   "constant":  "#F4DC82",
+                   "number":  "#EE8E7A",
+                   "string":  "#6FD89E",
+                   "attrName":  "#CEA4EC",
+                   "builtin":  "#82B2EC",
+                   "operator":  "#D6C8B8",
+                   "variable":  "#F4EFE9",
+                   "attrValue":  "#6FD89E",
+                   "keyword":  "#F09E5C",
+                   "function":  "#F4D692",
+                   "className":  "#8AD2EC",
+                   "regex":  "#EE84AC"
+               },
+    "wallpapers":  {
+                       "home":  {
+                                    "src":  "assets/egypt-khan-el-khalili-lanterns.jpg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.94
+                                },
+                       "chat":  {
+                                    "src":  "assets/egypt-khan-el-khalili-lanterns.jpg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.22
+                                }
+                   }
+}

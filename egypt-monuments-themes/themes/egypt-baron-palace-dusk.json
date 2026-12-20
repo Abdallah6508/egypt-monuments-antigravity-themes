@@ -1,0 +1,57 @@
+{
+    "id":  "egypt-baron-palace-dusk",
+    "label":  "Cairo — Baron Empain Dusk",
+    "mode":  "dark",
+    "seeds":  {
+                  "background":  "#151120",
+                  "foreground":  "#F2EEF6",
+                  "primary":  "#EB8258",
+                  "primaryForeground":  "#151120",
+                  "codeForeground":  "#F2B092",
+                  "sidebar":  "#100C18",
+                  "card":  "#221C33",
+                  "homeGlow":  "#EB82582E",
+                  "border":  "#A19CF224",
+                  "cardBorder":  "#EB825833",
+                  "link":  "#A19CF2",
+                  "success":  "#74D6A4",
+                  "warning":  "#F0C264",
+                  "error":  "#F27B86",
+                  "sidebarStrong":  "#0B0812",
+                  "cardStrong":  "#2D2544",
+                  "borderStrong":  "#A19CF24A",
+                  "cardBorderStrong":  "#EB82585E"
+              },
+    "syntax":  {
+                   "comment":  "#9B92B8",
+                   "punctuation":  "#BCB4D2",
+                   "property":  "#A6A2F4",
+                   "deleted":  "#F27B86",
+                   "inserted":  "#74D6A4",
+                   "tag":  "#EB8258",
+                   "constant":  "#F2DA88",
+                   "number":  "#F08C92",
+                   "string":  "#84D8AC",
+                   "attrName":  "#CBA4F5",
+                   "builtin":  "#A19CF2",
+                   "operator":  "#D0C9E2",
+                   "variable":  "#F2EEF6",
+                   "attrValue":  "#84D8AC",
+                   "keyword":  "#F08E6C",
+                   "function":  "#F3D098",
+                   "className":  "#8EC8EE",
+                   "regex":  "#F086B8"
+               },
+    "wallpapers":  {
+                       "home":  {
+                                    "src":  "assets/egypt-baron-palace-dusk.jpg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.94
+                                },
+                       "chat":  {
+                                    "src":  "assets/egypt-baron-palace-dusk.jpg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.22
+                                }
+                   }
+}

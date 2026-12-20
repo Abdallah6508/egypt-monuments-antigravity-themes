@@ -1,0 +1,57 @@
+{
+    "id":  "egypt-dahshur-bent-pyramid",
+    "label":  "Dahshur — Bent Pyramid Amber",
+    "mode":  "dark",
+    "seeds":  {
+                  "background":  "#151216",
+                  "foreground":  "#F2EEEB",
+                  "primary":  "#D9935B",
+                  "primaryForeground":  "#151216",
+                  "codeForeground":  "#E8B88A",
+                  "sidebar":  "#100D11",
+                  "card":  "#221C22",
+                  "homeGlow":  "#D9935B2E",
+                  "border":  "#D9935B24",
+                  "cardBorder":  "#D9935B33",
+                  "link":  "#8BA8EA",
+                  "success":  "#75D49E",
+                  "warning":  "#ECBE64",
+                  "error":  "#EE7A78",
+                  "sidebarStrong":  "#0B090C",
+                  "cardStrong":  "#2D252D",
+                  "borderStrong":  "#D9935B4A",
+                  "cardBorderStrong":  "#D9935B5E"
+              },
+    "syntax":  {
+                   "comment":  "#9F9099",
+                   "punctuation":  "#BEB0B8",
+                   "property":  "#92AEEC",
+                   "deleted":  "#EE7A78",
+                   "inserted":  "#75D49E",
+                   "tag":  "#D9935B",
+                   "constant":  "#F0D882",
+                   "number":  "#EB8C7E",
+                   "string":  "#88D6A8",
+                   "attrName":  "#C8A2EA",
+                   "builtin":  "#8BA8EA",
+                   "operator":  "#D2C5CC",
+                   "variable":  "#F2EEEB",
+                   "attrValue":  "#88D6A8",
+                   "keyword":  "#E29B68",
+                   "function":  "#F0CF98",
+                   "className":  "#94C8EA",
+                   "regex":  "#EC86AE"
+               },
+    "wallpapers":  {
+                       "home":  {
+                                    "src":  "assets/egypt-dahshur-bent-pyramid.jpg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.94
+                                },
+                       "chat":  {
+                                    "src":  "assets/egypt-dahshur-bent-pyramid.jpg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.22
+                                }
+                   }
+}

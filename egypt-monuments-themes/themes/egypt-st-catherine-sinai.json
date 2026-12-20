@@ -1,0 +1,57 @@
+{
+    "id":  "egypt-st-catherine-sinai",
+    "label":  "Sinai — St. Catherine Granite",
+    "mode":  "dark",
+    "seeds":  {
+                  "background":  "#101320",
+                  "foreground":  "#EFF1F8",
+                  "primary":  "#E69766",
+                  "primaryForeground":  "#101320",
+                  "codeForeground":  "#92B8F4",
+                  "sidebar":  "#0B0D17",
+                  "card":  "#1A1F33",
+                  "homeGlow":  "#E697662E",
+                  "border":  "#88B2F224",
+                  "cardBorder":  "#E6976633",
+                  "link":  "#88B2F2",
+                  "success":  "#72D6A4",
+                  "warning":  "#F0C264",
+                  "error":  "#F07C86",
+                  "sidebarStrong":  "#070910",
+                  "cardStrong":  "#232A45",
+                  "borderStrong":  "#88B2F24A",
+                  "cardBorderStrong":  "#E697665E"
+              },
+    "syntax":  {
+                   "comment":  "#8D96B5",
+                   "punctuation":  "#B0B8D2",
+                   "property":  "#92B8F4",
+                   "deleted":  "#F07C86",
+                   "inserted":  "#72D6A4",
+                   "tag":  "#E69766",
+                   "constant":  "#F2D88A",
+                   "number":  "#EE908A",
+                   "string":  "#80D8AE",
+                   "attrName":  "#C0A4F4",
+                   "builtin":  "#88B2F2",
+                   "operator":  "#C8CFE4",
+                   "variable":  "#EFF1F8",
+                   "attrValue":  "#80D8AE",
+                   "keyword":  "#EC9E74",
+                   "function":  "#F2D296",
+                   "className":  "#82CEEC",
+                   "regex":  "#F088B6"
+               },
+    "wallpapers":  {
+                       "home":  {
+                                    "src":  "assets/egypt-st-catherine-sinai.jpg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.94
+                                },
+                       "chat":  {
+                                    "src":  "assets/egypt-st-catherine-sinai.jpg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.22
+                                }
+                   }
+}

@@ -1,0 +1,57 @@
+{
+    "id":  "egypt-karnak-hypostyle",
+    "label":  "Luxor — Karnak Hypostyle Glow",
+    "mode":  "dark",
+    "seeds":  {
+                  "background":  "#17100A",
+                  "foreground":  "#F4EFE8",
+                  "primary":  "#EDAF52",
+                  "primaryForeground":  "#17100A",
+                  "codeForeground":  "#F2CE8A",
+                  "sidebar":  "#110C07",
+                  "card":  "#251A11",
+                  "homeGlow":  "#EDAF522E",
+                  "border":  "#EDAF5224",
+                  "cardBorder":  "#EDAF5233",
+                  "link":  "#7EAEEB",
+                  "success":  "#76D69C",
+                  "warning":  "#F2C45E",
+                  "error":  "#EF7A72",
+                  "sidebarStrong":  "#0D0905",
+                  "cardStrong":  "#312317",
+                  "borderStrong":  "#EDAF524A",
+                  "cardBorderStrong":  "#EDAF525E"
+              },
+    "syntax":  {
+                   "comment":  "#AE937A",
+                   "punctuation":  "#C9B5A2",
+                   "property":  "#8AB6EE",
+                   "deleted":  "#EF7A72",
+                   "inserted":  "#76D69C",
+                   "tag":  "#EDAF52",
+                   "constant":  "#F5DC82",
+                   "number":  "#EE8E7A",
+                   "string":  "#8ED8A6",
+                   "attrName":  "#D0A4EA",
+                   "builtin":  "#7EAEEB",
+                   "operator":  "#DAC7B6",
+                   "variable":  "#F4EFE8",
+                   "attrValue":  "#8ED8A6",
+                   "keyword":  "#EF9E5E",
+                   "function":  "#F5D89B",
+                   "className":  "#94CEEC",
+                   "regex":  "#EE84AA"
+               },
+    "wallpapers":  {
+                       "home":  {
+                                    "src":  "assets/egypt-karnak-hypostyle.jpg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.94
+                                },
+                       "chat":  {
+                                    "src":  "assets/egypt-karnak-hypostyle.jpg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.22
+                                }
+                   }
+}

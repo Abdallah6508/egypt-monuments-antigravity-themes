@@ -1,0 +1,57 @@
+{
+    "id":  "egypt-saqqara-step-pyramid",
+    "label":  "Saqqara — Step Pyramid Morning",
+    "mode":  "light",
+    "seeds":  {
+                  "background":  "#F3F0EA",
+                  "foreground":  "#24201A",
+                  "primary":  "#8A5A24",
+                  "primaryForeground":  "#FAF9F6",
+                  "codeForeground":  "#2B5B82",
+                  "sidebar":  "#EBE6DD",
+                  "card":  "#FBF9F5",
+                  "homeGlow":  "#8A5A2422",
+                  "border":  "#24201A1C",
+                  "cardBorder":  "#8A5A2429",
+                  "link":  "#255C88",
+                  "success":  "#227146",
+                  "warning":  "#8A570E",
+                  "error":  "#A92B23",
+                  "sidebarStrong":  "#E2DCD0",
+                  "cardStrong":  "#FFFFFF",
+                  "borderStrong":  "#24201A38",
+                  "cardBorderStrong":  "#8A5A244D"
+              },
+    "syntax":  {
+                   "comment":  "#6E6659",
+                   "punctuation":  "#5C5549",
+                   "property":  "#265D87",
+                   "deleted":  "#A92B23",
+                   "inserted":  "#227146",
+                   "tag":  "#8A5A24",
+                   "constant":  "#685E12",
+                   "number":  "#9A2432",
+                   "string":  "#226B44",
+                   "attrName":  "#36468C",
+                   "builtin":  "#255C88",
+                   "operator":  "#544E43",
+                   "variable":  "#24201A",
+                   "attrValue":  "#226B44",
+                   "keyword":  "#854F1C",
+                   "function":  "#1E5B6B",
+                   "className":  "#7A4A20",
+                   "regex":  "#962452"
+               },
+    "wallpapers":  {
+                       "home":  {
+                                    "src":  "assets/egypt-saqqara-step-pyramid.jpg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.94
+                                },
+                       "chat":  {
+                                    "src":  "assets/egypt-saqqara-step-pyramid.jpg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.22
+                                }
+                   }
+}

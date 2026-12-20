@@ -1,0 +1,57 @@
+{
+    "id":  "egypt-dendera-celestial",
+    "label":  "Qena — Dendera Temple Night",
+    "mode":  "dark",
+    "seeds":  {
+                  "background":  "#14110E",
+                  "foreground":  "#F2EFEA",
+                  "primary":  "#6EB8DF",
+                  "primaryForeground":  "#14110E",
+                  "codeForeground":  "#ECC47A",
+                  "sidebar":  "#0F0C09",
+                  "card":  "#211B16",
+                  "homeGlow":  "#6EB8DF2E",
+                  "border":  "#6EB8DF24",
+                  "cardBorder":  "#6EB8DF33",
+                  "link":  "#7AC2E8",
+                  "success":  "#74D6A2",
+                  "warning":  "#F0C262",
+                  "error":  "#F07A76",
+                  "sidebarStrong":  "#0B0806",
+                  "cardStrong":  "#2C241D",
+                  "borderStrong":  "#6EB8DF4A",
+                  "cardBorderStrong":  "#6EB8DF5E"
+              },
+    "syntax":  {
+                   "comment":  "#A19488",
+                   "punctuation":  "#BFB4A9",
+                   "property":  "#82C6EA",
+                   "deleted":  "#F07A76",
+                   "inserted":  "#74D6A2",
+                   "tag":  "#6EB8DF",
+                   "constant":  "#F2D682",
+                   "number":  "#EE907C",
+                   "string":  "#84D8AC",
+                   "attrName":  "#C4A4F0",
+                   "builtin":  "#7AC2E8",
+                   "operator":  "#D2C9BF",
+                   "variable":  "#F2EFEA",
+                   "attrValue":  "#84D8AC",
+                   "keyword":  "#E8A45C",
+                   "function":  "#F0CF8A",
+                   "className":  "#7ED6D4",
+                   "regex":  "#EE86AE"
+               },
+    "wallpapers":  {
+                       "home":  {
+                                    "src":  "assets/egypt-dendera-celestial.jpg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.94
+                                },
+                       "chat":  {
+                                    "src":  "assets/egypt-dendera-celestial.jpg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.22
+                                }
+                   }
+}

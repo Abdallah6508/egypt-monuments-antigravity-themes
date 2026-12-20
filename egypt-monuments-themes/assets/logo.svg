@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <radialGradient id="gizaSealBg" cx="50%" cy="32%" r="70%">
+      <stop offset="0%" stop-color="#271C19" />
+      <stop offset="58%" stop-color="#140F16" />
+      <stop offset="100%" stop-color="#09080E" />
+    </radialGradient>
+    <linearGradient id="gizaGoldRim" x1="12%" y1="8%" x2="88%" y2="92%">
+      <stop offset="0%" stop-color="#FBE4A8" />
+      <stop offset="48%" stop-color="#E2A44B" />
+      <stop offset="100%" stop-color="#8B5620" />
+    </linearGradient>
+    <radialGradient id="solarDiskGlow" cx="50%" cy="38%" r="36%">
+      <stop offset="0%" stop-color="#FFEBB8" stop-opacity="0.92" />
+      <stop offset="40%" stop-color="#E6A44C" stop-opacity="0.38" />
+      <stop offset="100%" stop-color="#E6A44C" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="pyrLit" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6CA7A" />
+      <stop offset="55%" stop-color="#D4883E" />
+      <stop offset="100%" stop-color="#8E4E22" />
+    </linearGradient>
+    <linearGradient id="pyrShade" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3E2A26" />
+      <stop offset="100%" stop-color="#160E12" />
+    </linearGradient>
+    <linearGradient id="duneGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4A2D1E" />
+      <stop offset="100%" stop-color="#0F0B0E" />
+    </linearGradient>
+    <clipPath id="gizaClip">
+      <circle cx="128" cy="128" r="96" />
+    </clipPath>
+  </defs>
+
+  <!-- Outer high-contrast circular architectural emblem with ~10% margin -->
+  <circle cx="128" cy="128" r="102" fill="url(#gizaSealBg)" stroke="url(#gizaGoldRim)" stroke-width="5.5" />
+  <circle cx="128" cy="128" r="93" fill="none" stroke="#FBE4A8" stroke-width="1" stroke-opacity="0.32" />
+
+  <g clip-path="url(#gizaClip)">
+    <!-- Warm solar / desert horizon glow -->
+    <circle cx="128" cy="96" r="68" fill="url(#solarDiskGlow)" />
+
+    <!-- Subtle astronomical arcs & meridian hairline -->
+    <circle cx="128" cy="128" r="64" fill="none" stroke="#F6CA7A" stroke-width="0.9" stroke-opacity="0.2" />
+    <line x1="128" y1="30" x2="128" y2="180" stroke="#F6CA7A" stroke-width="0.8" stroke-opacity="0.18" />
+
+    <!-- Crisp desert stars -->
+    <circle cx="74" cy="70" r="1.4" fill="#FFF3D4" opacity="0.85" />
+    <circle cx="182" cy="66" r="1.6" fill="#FFF3D4" opacity="0.9" />
+    <circle cx="156" cy="54" r="1.1" fill="#F6CA7A" opacity="0.7" />
+    <circle cx="96" cy="56" r="1.1" fill="#F6CA7A" opacity="0.65" />
+
+    <!-- Pharaonic solar disk -->
+    <circle cx="128" cy="78" r="13" fill="#FFF1C9" opacity="0.95" />
+    <circle cx="128" cy="78" r="18" fill="none" stroke="#F6CA7A" stroke-width="1" stroke-opacity="0.45" />
+
+    <!-- Back-right pyramid (Menkaure) -->
+    <polygon points="174,116 142,166 178,166" fill="url(#pyrLit)" opacity="0.88" />
+    <polygon points="174,116 178,166 212,166" fill="url(#pyrShade)" />
+
+    <!-- Center Great Pyramid (Khafre / Khufu) -->
+    <polygon points="128,96 76,168 134,168" fill="url(#pyrLit)" />
+    <polygon points="128,96 134,168 182,168" fill="url(#pyrShade)" />
+    <line x1="128" y1="96" x2="134" y2="168" stroke="#FFE9B5" stroke-width="1" stroke-opacity="0.55" />
+
+    <!-- Front-left pyramid -->
+    <polygon points="84,114 42,170 89,170" fill="url(#pyrLit)" opacity="0.94" />
+    <polygon points="84,114 89,170 124,170" fill="url(#pyrShade)" />
+    <line x1="84" y1="114" x2="89" y2="170" stroke="#FFE9B5" stroke-width="0.9" stroke-opacity="0.45" />
+
+    <!-- Sweeping desert dunes foreground -->
+    <path d="M24,168 Q84,154 134,170 T232,166 L232,232 L24,232 Z" fill="url(#duneGrad)" />
+    <path d="M24,186 Q110,172 178,188 T232,184 L232,232 L24,232 Z" fill="#0B090F" opacity="0.9" />
+    <path d="M40,168 Q94,158 144,170" fill="none" stroke="#E6A44C" stroke-width="1.1" stroke-opacity="0.45" />
+  </g>
+</svg>

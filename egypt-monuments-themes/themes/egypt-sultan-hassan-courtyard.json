@@ -1,0 +1,57 @@
+{
+    "id":  "egypt-sultan-hassan-courtyard",
+    "label":  "Cairo — Sultan Hassan Marble",
+    "mode":  "light",
+    "seeds":  {
+                  "background":  "#F4F0EA",
+                  "foreground":  "#23201C",
+                  "primary":  "#855828",
+                  "primaryForeground":  "#FAF9F6",
+                  "codeForeground":  "#225E8A",
+                  "sidebar":  "#ECE6DE",
+                  "card":  "#FBF9F6",
+                  "homeGlow":  "#85582822",
+                  "border":  "#23201C1C",
+                  "cardBorder":  "#85582829",
+                  "link":  "#225F8B",
+                  "success":  "#227146",
+                  "warning":  "#89560F",
+                  "error":  "#A92B23",
+                  "sidebarStrong":  "#E2DBD0",
+                  "cardStrong":  "#FFFFFF",
+                  "borderStrong":  "#23201C38",
+                  "cardBorderStrong":  "#8558284D"
+              },
+    "syntax":  {
+                   "comment":  "#6D665C",
+                   "punctuation":  "#5B544C",
+                   "property":  "#225F8B",
+                   "deleted":  "#A92B23",
+                   "inserted":  "#227146",
+                   "tag":  "#855828",
+                   "constant":  "#685E12",
+                   "number":  "#9A2232",
+                   "string":  "#226B44",
+                   "attrName":  "#38458C",
+                   "builtin":  "#225F8B",
+                   "operator":  "#534D45",
+                   "variable":  "#23201C",
+                   "attrValue":  "#226B44",
+                   "keyword":  "#824E20",
+                   "function":  "#1D5D6A",
+                   "className":  "#784A22",
+                   "regex":  "#962452"
+               },
+    "wallpapers":  {
+                       "home":  {
+                                    "src":  "assets/egypt-sultan-hassan-courtyard.jpg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.94
+                                },
+                       "chat":  {
+                                    "src":  "assets/egypt-sultan-hassan-courtyard.jpg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.22
+                                }
+                   }
+}

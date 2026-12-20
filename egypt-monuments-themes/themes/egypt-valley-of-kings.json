@@ -1,0 +1,57 @@
+{
+    "id":  "egypt-valley-of-kings",
+    "label":  "Luxor — Valley of the Kings Canyon",
+    "mode":  "dark",
+    "seeds":  {
+                  "background":  "#171110",
+                  "foreground":  "#F3EDEB",
+                  "primary":  "#DF865E",
+                  "primaryForeground":  "#171110",
+                  "codeForeground":  "#ECA98B",
+                  "sidebar":  "#110C0B",
+                  "card":  "#251B19",
+                  "homeGlow":  "#DF865E2E",
+                  "border":  "#DF865E24",
+                  "cardBorder":  "#DF865E33",
+                  "link":  "#8BA6EC",
+                  "success":  "#75D4A0",
+                  "warning":  "#ECBC64",
+                  "error":  "#F07874",
+                  "sidebarStrong":  "#0C0807",
+                  "cardStrong":  "#312421",
+                  "borderStrong":  "#DF865E4A",
+                  "cardBorderStrong":  "#DF865E5E"
+              },
+    "syntax":  {
+                   "comment":  "#A88F88",
+                   "punctuation":  "#C4B1AC",
+                   "property":  "#92ACEE",
+                   "deleted":  "#F07874",
+                   "inserted":  "#75D4A0",
+                   "tag":  "#DF865E",
+                   "constant":  "#F0D884",
+                   "number":  "#EC8886",
+                   "string":  "#88D6A6",
+                   "attrName":  "#C8A2E8",
+                   "builtin":  "#8BA6EC",
+                   "operator":  "#D6C4BF",
+                   "variable":  "#F3EDEB",
+                   "attrValue":  "#88D6A6",
+                   "keyword":  "#E6926E",
+                   "function":  "#F0CF98",
+                   "className":  "#94C8EA",
+                   "regex":  "#EC82A8"
+               },
+    "wallpapers":  {
+                       "home":  {
+                                    "src":  "assets/egypt-valley-of-kings.jpg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.94
+                                },
+                       "chat":  {
+                                    "src":  "assets/egypt-valley-of-kings.jpg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.22
+                                }
+                   }
+}

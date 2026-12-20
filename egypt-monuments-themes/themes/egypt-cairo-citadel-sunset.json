@@ -1,0 +1,57 @@
+{
+    "id":  "egypt-cairo-citadel-sunset",
+    "label":  "Cairo — Saladin Citadel Sunset",
+    "mode":  "dark",
+    "seeds":  {
+                  "background":  "#161116",
+                  "foreground":  "#F3EEEC",
+                  "primary":  "#EC9344",
+                  "primaryForeground":  "#161116",
+                  "codeForeground":  "#F2BC7E",
+                  "sidebar":  "#100C10",
+                  "card":  "#241C24",
+                  "homeGlow":  "#EC93442E",
+                  "border":  "#EC934424",
+                  "cardBorder":  "#EC934433",
+                  "link":  "#92ACEE",
+                  "success":  "#74D5A0",
+                  "warning":  "#F2C15E",
+                  "error":  "#F07876",
+                  "sidebarStrong":  "#0B080B",
+                  "cardStrong":  "#302530",
+                  "borderStrong":  "#EC93444A",
+                  "cardBorderStrong":  "#EC93445E"
+              },
+    "syntax":  {
+                   "comment":  "#A28F9C",
+                   "punctuation":  "#C0B0BA",
+                   "property":  "#98B2F0",
+                   "deleted":  "#F07876",
+                   "inserted":  "#74D5A0",
+                   "tag":  "#EC9344",
+                   "constant":  "#F3DA82",
+                   "number":  "#EE8C7C",
+                   "string":  "#86D7AA",
+                   "attrName":  "#CAA2EE",
+                   "builtin":  "#92ACEE",
+                   "operator":  "#D4C5CE",
+                   "variable":  "#F3EEEC",
+                   "attrValue":  "#86D7AA",
+                   "keyword":  "#F0995C",
+                   "function":  "#F4D494",
+                   "className":  "#90CCEC",
+                   "regex":  "#EE84B0"
+               },
+    "wallpapers":  {
+                       "home":  {
+                                    "src":  "assets/egypt-cairo-citadel-sunset.jpg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.94
+                                },
+                       "chat":  {
+                                    "src":  "assets/egypt-cairo-citadel-sunset.jpg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.22
+                                }
+                   }
+}

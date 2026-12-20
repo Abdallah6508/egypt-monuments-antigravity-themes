@@ -1,0 +1,57 @@
+{
+    "id":  "egypt-kom-ombo-twilight",
+    "label":  "Aswan — Kom Ombo Nile Dusk",
+    "mode":  "dark",
+    "seeds":  {
+                  "background":  "#11111E",
+                  "foreground":  "#F0F0F7",
+                  "primary":  "#EE9E4C",
+                  "primaryForeground":  "#11111E",
+                  "codeForeground":  "#F2C282",
+                  "sidebar":  "#0C0C16",
+                  "card":  "#1B1B30",
+                  "homeGlow":  "#EE9E4C2E",
+                  "border":  "#86B2F224",
+                  "cardBorder":  "#EE9E4C33",
+                  "link":  "#86B2F2",
+                  "success":  "#72D6A4",
+                  "warning":  "#F0C462",
+                  "error":  "#F07A80",
+                  "sidebarStrong":  "#080810",
+                  "cardStrong":  "#252542",
+                  "borderStrong":  "#86B2F24A",
+                  "cardBorderStrong":  "#EE9E4C5E"
+              },
+    "syntax":  {
+                   "comment":  "#9092B3",
+                   "punctuation":  "#B2B4CE",
+                   "property":  "#8EB8F4",
+                   "deleted":  "#F07A80",
+                   "inserted":  "#72D6A4",
+                   "tag":  "#EE9E4C",
+                   "constant":  "#F3DA86",
+                   "number":  "#EE8E7E",
+                   "string":  "#80D9AE",
+                   "attrName":  "#C2A4F5",
+                   "builtin":  "#86B2F2",
+                   "operator":  "#C8CAE0",
+                   "variable":  "#F0F0F7",
+                   "attrValue":  "#80D9AE",
+                   "keyword":  "#F09E62",
+                   "function":  "#F3D492",
+                   "className":  "#86CEEE",
+                   "regex":  "#F088B4"
+               },
+    "wallpapers":  {
+                       "home":  {
+                                    "src":  "assets/egypt-kom-ombo-twilight.jpg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.94
+                                },
+                       "chat":  {
+                                    "src":  "assets/egypt-kom-ombo-twilight.jpg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.22
+                                }
+                   }
+}

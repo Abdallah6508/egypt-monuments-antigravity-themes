@@ -1,0 +1,57 @@
+{
+    "id":  "egypt-giza-twilight-dunes",
+    "label":  "Giza — Twilight Dunes",
+    "mode":  "dark",
+    "seeds":  {
+                  "background":  "#181214",
+                  "foreground":  "#F2ECEB",
+                  "primary":  "#DF8A72",
+                  "primaryForeground":  "#181214",
+                  "codeForeground":  "#ECAFA0",
+                  "sidebar":  "#120D0F",
+                  "card":  "#251C1F",
+                  "homeGlow":  "#DF8A722E",
+                  "border":  "#DF8A7224",
+                  "cardBorder":  "#DF8A7233",
+                  "link":  "#97B0EE",
+                  "success":  "#78D4A2",
+                  "warning":  "#ECBE6C",
+                  "error":  "#F07A7C",
+                  "sidebarStrong":  "#0D090B",
+                  "cardStrong":  "#312529",
+                  "borderStrong":  "#DF8A724A",
+                  "cardBorderStrong":  "#DF8A725E"
+              },
+    "syntax":  {
+                   "comment":  "#A78E94",
+                   "punctuation":  "#C2B0B4",
+                   "property":  "#9CB4F0",
+                   "deleted":  "#F07A7C",
+                   "inserted":  "#78D4A2",
+                   "tag":  "#DF8A72",
+                   "constant":  "#EFE08E",
+                   "number":  "#EC8B9A",
+                   "string":  "#8ED6AC",
+                   "attrName":  "#CAA4EA",
+                   "builtin":  "#97B0EE",
+                   "operator":  "#D6C5C8",
+                   "variable":  "#F2ECEB",
+                   "attrValue":  "#8ED6AC",
+                   "keyword":  "#E59680",
+                   "function":  "#F0CFA0",
+                   "className":  "#9ACAE8",
+                   "regex":  "#EB86B2"
+               },
+    "wallpapers":  {
+                       "home":  {
+                                    "src":  "assets/egypt-giza-twilight-dunes.jpg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.94
+                                },
+                       "chat":  {
+                                    "src":  "assets/egypt-giza-twilight-dunes.jpg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.22
+                                }
+                   }
+}

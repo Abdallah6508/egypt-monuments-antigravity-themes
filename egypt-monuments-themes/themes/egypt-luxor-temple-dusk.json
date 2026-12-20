@@ -1,0 +1,57 @@
+{
+    "id":  "egypt-luxor-temple-dusk",
+    "label":  "Luxor — Temple Avenue Dusk",
+    "mode":  "dark",
+    "seeds":  {
+                  "background":  "#0D1322",
+                  "foreground":  "#EFF2F8",
+                  "primary":  "#EBB25C",
+                  "primaryForeground":  "#0D1322",
+                  "codeForeground":  "#8EC0F6",
+                  "sidebar":  "#090D18",
+                  "card":  "#162038",
+                  "homeGlow":  "#EBB25C2E",
+                  "border":  "#74A6E824",
+                  "cardBorder":  "#74A6E836",
+                  "link":  "#85B8F5",
+                  "success":  "#6FD6A6",
+                  "warning":  "#F0C464",
+                  "error":  "#F07C84",
+                  "sidebarStrong":  "#060912",
+                  "cardStrong":  "#1F2D4E",
+                  "borderStrong":  "#74A6E84A",
+                  "cardBorderStrong":  "#74A6E85E"
+              },
+    "syntax":  {
+                   "comment":  "#8799BA",
+                   "punctuation":  "#ACBBD6",
+                   "property":  "#8EC0F6",
+                   "deleted":  "#F07C84",
+                   "inserted":  "#6FD6A6",
+                   "tag":  "#EBB25C",
+                   "constant":  "#F2D888",
+                   "number":  "#EE9480",
+                   "string":  "#7ED9B2",
+                   "attrName":  "#BEA4F5",
+                   "builtin":  "#85B8F5",
+                   "operator":  "#C6D3E8",
+                   "variable":  "#EFF2F8",
+                   "attrValue":  "#7ED9B2",
+                   "keyword":  "#F0A66A",
+                   "function":  "#F3D492",
+                   "className":  "#7CD2EC",
+                   "regex":  "#F08AB6"
+               },
+    "wallpapers":  {
+                       "home":  {
+                                    "src":  "assets/egypt-luxor-temple-dusk.jpg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.94
+                                },
+                       "chat":  {
+                                    "src":  "assets/egypt-luxor-temple-dusk.jpg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.22
+                                }
+                   }
+}

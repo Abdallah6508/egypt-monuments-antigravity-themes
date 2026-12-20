@@ -1,0 +1,57 @@
+{
+    "id":  "egypt-alexandria-qaitbay",
+    "label":  "Alexandria — Qaitbay Mediterranean",
+    "mode":  "light",
+    "seeds":  {
+                  "background":  "#F0F4F6",
+                  "foreground":  "#1B2328",
+                  "primary":  "#13677A",
+                  "primaryForeground":  "#F8FBFB",
+                  "codeForeground":  "#8A5A24",
+                  "sidebar":  "#E5ECF0",
+                  "card":  "#FAFDFE",
+                  "homeGlow":  "#13677A22",
+                  "border":  "#1B23281C",
+                  "cardBorder":  "#13677A29",
+                  "link":  "#19608E",
+                  "success":  "#1F714A",
+                  "warning":  "#895610",
+                  "error":  "#A92B23",
+                  "sidebarStrong":  "#DAE4E9",
+                  "cardStrong":  "#FFFFFF",
+                  "borderStrong":  "#1B232838",
+                  "cardBorderStrong":  "#13677A4D"
+              },
+    "syntax":  {
+                   "comment":  "#5D6B73",
+                   "punctuation":  "#4B5860",
+                   "property":  "#19608E",
+                   "deleted":  "#A92B23",
+                   "inserted":  "#1F714A",
+                   "tag":  "#13677A",
+                   "constant":  "#6E5A14",
+                   "number":  "#9A2236",
+                   "string":  "#1F6B48",
+                   "attrName":  "#36468E",
+                   "builtin":  "#13677A",
+                   "operator":  "#455158",
+                   "variable":  "#1B2328",
+                   "attrValue":  "#1F6B48",
+                   "keyword":  "#885220",
+                   "function":  "#12606E",
+                   "className":  "#7A4C22",
+                   "regex":  "#962454"
+               },
+    "wallpapers":  {
+                       "home":  {
+                                    "src":  "assets/egypt-alexandria-qaitbay.jpg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.94
+                                },
+                       "chat":  {
+                                    "src":  "assets/egypt-alexandria-qaitbay.jpg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.22
+                                }
+                   }
+}

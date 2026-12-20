@@ -1,0 +1,57 @@
+{
+    "id":  "egypt-siwa-shali-oasis",
+    "label":  "Siwa — Shali Fortress Dusk",
+    "mode":  "dark",
+    "seeds":  {
+                  "background":  "#17111C",
+                  "foreground":  "#F2EEF4",
+                  "primary":  "#E59556",
+                  "primaryForeground":  "#17111C",
+                  "codeForeground":  "#F0BE8E",
+                  "sidebar":  "#110C15",
+                  "card":  "#241C2C",
+                  "homeGlow":  "#E595562E",
+                  "border":  "#A0A2F024",
+                  "cardBorder":  "#E5955633",
+                  "link":  "#A0A2F0",
+                  "success":  "#74D498",
+                  "warning":  "#F0C264",
+                  "error":  "#F07A82",
+                  "sidebarStrong":  "#0C080F",
+                  "cardStrong":  "#30253B",
+                  "borderStrong":  "#A0A2F04A",
+                  "cardBorderStrong":  "#E595565E"
+              },
+    "syntax":  {
+                   "comment":  "#A092B0",
+                   "punctuation":  "#C0B4CC",
+                   "property":  "#A4A6F2",
+                   "deleted":  "#F07A82",
+                   "inserted":  "#74D498",
+                   "tag":  "#E59556",
+                   "constant":  "#F2DA88",
+                   "number":  "#EE8E8A",
+                   "string":  "#84D6A6",
+                   "attrName":  "#CAA4F2",
+                   "builtin":  "#A0A2F0",
+                   "operator":  "#D2C8DC",
+                   "variable":  "#F2EEF4",
+                   "attrValue":  "#84D6A6",
+                   "keyword":  "#EB9C68",
+                   "function":  "#F2D296",
+                   "className":  "#90C8EE",
+                   "regex":  "#EE86B4"
+               },
+    "wallpapers":  {
+                       "home":  {
+                                    "src":  "assets/egypt-siwa-shali-oasis.jpg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.94
+                                },
+                       "chat":  {
+                                    "src":  "assets/egypt-siwa-shali-oasis.jpg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.22
+                                }
+                   }
+}

@@ -1,0 +1,57 @@
+{
+    "id":  "egypt-giza-golden-sunset",
+    "label":  "Giza — Golden Sunset",
+    "mode":  "dark",
+    "seeds":  {
+                  "background":  "#160F0A",
+                  "foreground":  "#F3EEE9",
+                  "primary":  "#E6A44C",
+                  "primaryForeground":  "#160F0A",
+                  "codeForeground":  "#F0C382",
+                  "sidebar":  "#110B07",
+                  "card":  "#231710",
+                  "homeGlow":  "#E6A44C2E",
+                  "border":  "#E6A44C24",
+                  "cardBorder":  "#E6A44C33",
+                  "link":  "#7CA9EC",
+                  "success":  "#74D49B",
+                  "warning":  "#F0C15A",
+                  "error":  "#EE7870",
+                  "sidebarStrong":  "#0D0805",
+                  "cardStrong":  "#2E1F15",
+                  "borderStrong":  "#E6A44C4A",
+                  "cardBorderStrong":  "#E6A44C5E"
+              },
+    "syntax":  {
+                   "comment":  "#A98E79",
+                   "punctuation":  "#C4B1A1",
+                   "property":  "#88B2EE",
+                   "deleted":  "#EE7870",
+                   "inserted":  "#74D49B",
+                   "tag":  "#E6A44C",
+                   "constant":  "#F2D87C",
+                   "number":  "#EC8B7A",
+                   "string":  "#8CD6A4",
+                   "attrName":  "#CFA2E8",
+                   "builtin":  "#7CA9EC",
+                   "operator":  "#D6C4B6",
+                   "variable":  "#F3EEE9",
+                   "attrValue":  "#8CD6A4",
+                   "keyword":  "#EB9860",
+                   "function":  "#F3D397",
+                   "className":  "#95CBEB",
+                   "regex":  "#EC82A8"
+               },
+    "wallpapers":  {
+                       "home":  {
+                                    "src":  "assets/egypt-giza-golden-sunset.jpg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.94
+                                },
+                       "chat":  {
+                                    "src":  "assets/egypt-giza-golden-sunset.jpg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.22
+                                }
+                   }
+}

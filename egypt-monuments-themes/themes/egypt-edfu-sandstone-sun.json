@@ -1,0 +1,57 @@
+{
+    "id":  "egypt-edfu-sandstone-sun",
+    "label":  "Edfu — Temple of Horus Noon",
+    "mode":  "light",
+    "seeds":  {
+                  "background":  "#F4F0E9",
+                  "foreground":  "#24201A",
+                  "primary":  "#8D5925",
+                  "primaryForeground":  "#FAF8F5",
+                  "codeForeground":  "#245B84",
+                  "sidebar":  "#EBE5DC",
+                  "card":  "#FBF9F5",
+                  "homeGlow":  "#8D592522",
+                  "border":  "#24201A1C",
+                  "cardBorder":  "#8D592529",
+                  "link":  "#1F5E8E",
+                  "success":  "#227146",
+                  "warning":  "#8A560E",
+                  "error":  "#A92B23",
+                  "sidebarStrong":  "#E1D9CD",
+                  "cardStrong":  "#FFFFFF",
+                  "borderStrong":  "#24201A38",
+                  "cardBorderStrong":  "#8D59254D"
+              },
+    "syntax":  {
+                   "comment":  "#6E6659",
+                   "punctuation":  "#5C5549",
+                   "property":  "#1F5E8E",
+                   "deleted":  "#A92B23",
+                   "inserted":  "#227146",
+                   "tag":  "#8D5925",
+                   "constant":  "#685E12",
+                   "number":  "#9A2230",
+                   "string":  "#226B44",
+                   "attrName":  "#36468C",
+                   "builtin":  "#1F5E8E",
+                   "operator":  "#544E43",
+                   "variable":  "#24201A",
+                   "attrValue":  "#226B44",
+                   "keyword":  "#874E1C",
+                   "function":  "#1D5D6E",
+                   "className":  "#7A4A20",
+                   "regex":  "#962452"
+               },
+    "wallpapers":  {
+                       "home":  {
+                                    "src":  "assets/egypt-edfu-sandstone-sun.jpg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.94
+                                },
+                       "chat":  {
+                                    "src":  "assets/egypt-edfu-sandstone-sun.jpg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.22
+                                }
+                   }
+}

@@ -1,0 +1,57 @@
+{
+    "id":  "egypt-giza-starry-night",
+    "label":  "Giza — Starry Night",
+    "mode":  "dark",
+    "seeds":  {
+                  "background":  "#0D131F",
+                  "foreground":  "#EDF2F8",
+                  "primary":  "#92B8F2",
+                  "primaryForeground":  "#0D131F",
+                  "codeForeground":  "#E7CA88",
+                  "sidebar":  "#090D16",
+                  "card":  "#172033",
+                  "homeGlow":  "#92B8F22E",
+                  "border":  "#92B8F224",
+                  "cardBorder":  "#92B8F233",
+                  "link":  "#92B8F2",
+                  "success":  "#72D6A8",
+                  "warning":  "#ECC468",
+                  "error":  "#F07D86",
+                  "sidebarStrong":  "#060910",
+                  "cardStrong":  "#202C45",
+                  "borderStrong":  "#92B8F24A",
+                  "cardBorderStrong":  "#92B8F25E"
+              },
+    "syntax":  {
+                   "comment":  "#8797B5",
+                   "punctuation":  "#ABB9D2",
+                   "property":  "#98BEF5",
+                   "deleted":  "#F07D86",
+                   "inserted":  "#72D6A8",
+                   "tag":  "#E5C168",
+                   "constant":  "#F0D690",
+                   "number":  "#EC9882",
+                   "string":  "#80D9B5",
+                   "attrName":  "#C1A4F4",
+                   "builtin":  "#92B8F2",
+                   "operator":  "#C7D2E6",
+                   "variable":  "#EDF2F8",
+                   "attrValue":  "#80D9B5",
+                   "keyword":  "#C7ABFA",
+                   "function":  "#F0D284",
+                   "className":  "#80D4EC",
+                   "regex":  "#F08CB8"
+               },
+    "wallpapers":  {
+                       "home":  {
+                                    "src":  "assets/egypt-giza-starry-night.jpg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.94
+                                },
+                       "chat":  {
+                                    "src":  "assets/egypt-giza-starry-night.jpg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.22
+                                }
+                   }
+}

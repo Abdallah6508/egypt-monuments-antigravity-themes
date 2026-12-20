@@ -1,0 +1,57 @@
+{
+    "id":  "egypt-philae-nile-mist",
+    "label":  "Aswan — Philae Island Morning",
+    "mode":  "light",
+    "seeds":  {
+                  "background":  "#F1F3F2",
+                  "foreground":  "#1E2322",
+                  "primary":  "#1D6A68",
+                  "primaryForeground":  "#F9FBFB",
+                  "codeForeground":  "#855622",
+                  "sidebar":  "#E6EBEA",
+                  "card":  "#FAFBFB",
+                  "homeGlow":  "#1D6A6822",
+                  "border":  "#1E23221C",
+                  "cardBorder":  "#1D6A6829",
+                  "link":  "#235E8A",
+                  "success":  "#217148",
+                  "warning":  "#875710",
+                  "error":  "#A92B23",
+                  "sidebarStrong":  "#DCE3E1",
+                  "cardStrong":  "#FFFFFF",
+                  "borderStrong":  "#1E232238",
+                  "cardBorderStrong":  "#1D6A684D"
+              },
+    "syntax":  {
+                   "comment":  "#626D6A",
+                   "punctuation":  "#505A57",
+                   "property":  "#235E8A",
+                   "deleted":  "#A92B23",
+                   "inserted":  "#217148",
+                   "tag":  "#1D6A68",
+                   "constant":  "#735B12",
+                   "number":  "#9A2434",
+                   "string":  "#216C46",
+                   "attrName":  "#36468C",
+                   "builtin":  "#1D6A68",
+                   "operator":  "#495350",
+                   "variable":  "#1E2322",
+                   "attrValue":  "#216C46",
+                   "keyword":  "#855220",
+                   "function":  "#196066",
+                   "className":  "#7A4B22",
+                   "regex":  "#962452"
+               },
+    "wallpapers":  {
+                       "home":  {
+                                    "src":  "assets/egypt-philae-nile-mist.jpg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.94
+                                },
+                       "chat":  {
+                                    "src":  "assets/egypt-philae-nile-mist.jpg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.22
+                                }
+                   }
+}

@@ -1,0 +1,57 @@
+{
+    "id":  "egypt-hatshepsut-cliffs",
+    "label":  "Luxor — Hatshepsut Limestone Dawn",
+    "mode":  "light",
+    "seeds":  {
+                  "background":  "#F4F0EB",
+                  "foreground":  "#25201B",
+                  "primary":  "#94512B",
+                  "primaryForeground":  "#FAF9F7",
+                  "codeForeground":  "#7E4322",
+                  "sidebar":  "#ECE6DF",
+                  "card":  "#FBF9F6",
+                  "homeGlow":  "#94512B22",
+                  "border":  "#25201B1C",
+                  "cardBorder":  "#94512B29",
+                  "link":  "#23617A",
+                  "success":  "#227146",
+                  "warning":  "#895610",
+                  "error":  "#A92B23",
+                  "sidebarStrong":  "#E2DBD2",
+                  "cardStrong":  "#FFFFFF",
+                  "borderStrong":  "#25201B38",
+                  "cardBorderStrong":  "#94512B4D"
+              },
+    "syntax":  {
+                   "comment":  "#70675E",
+                   "punctuation":  "#5D564E",
+                   "property":  "#23617A",
+                   "deleted":  "#A92B23",
+                   "inserted":  "#227146",
+                   "tag":  "#94512B",
+                   "constant":  "#6B5D14",
+                   "number":  "#9A2230",
+                   "string":  "#226C44",
+                   "attrName":  "#3C428A",
+                   "builtin":  "#23617A",
+                   "operator":  "#564E46",
+                   "variable":  "#25201B",
+                   "attrValue":  "#226C44",
+                   "keyword":  "#8C4A26",
+                   "function":  "#1D5E64",
+                   "className":  "#7F481E",
+                   "regex":  "#98224E"
+               },
+    "wallpapers":  {
+                       "home":  {
+                                    "src":  "assets/egypt-hatshepsut-cliffs.jpg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.94
+                                },
+                       "chat":  {
+                                    "src":  "assets/egypt-hatshepsut-cliffs.jpg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.22
+                                }
+                   }
+}

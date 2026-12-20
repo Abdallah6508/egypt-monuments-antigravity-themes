@@ -1,0 +1,57 @@
+{
+    "id":  "egypt-abydos-seti-hall",
+    "label":  "Sohag — Abydos Sacred Reliefs",
+    "mode":  "light",
+    "seeds":  {
+                  "background":  "#F4EFE8",
+                  "foreground":  "#26201A",
+                  "primary":  "#8E5329",
+                  "primaryForeground":  "#FAF8F5",
+                  "codeForeground":  "#1E6566",
+                  "sidebar":  "#ECE5DC",
+                  "card":  "#FBF9F5",
+                  "homeGlow":  "#8E532922",
+                  "border":  "#26201A1C",
+                  "cardBorder":  "#8E532929",
+                  "link":  "#1E6768",
+                  "success":  "#227146",
+                  "warning":  "#895610",
+                  "error":  "#A92B23",
+                  "sidebarStrong":  "#E2D9CE",
+                  "cardStrong":  "#FFFFFF",
+                  "borderStrong":  "#26201A38",
+                  "cardBorderStrong":  "#8E53294D"
+              },
+    "syntax":  {
+                   "comment":  "#71675C",
+                   "punctuation":  "#5E554C",
+                   "property":  "#1E6768",
+                   "deleted":  "#A92B23",
+                   "inserted":  "#227146",
+                   "tag":  "#8E5329",
+                   "constant":  "#6A5D12",
+                   "number":  "#9A2230",
+                   "string":  "#226B44",
+                   "attrName":  "#3C428A",
+                   "builtin":  "#1E6768",
+                   "operator":  "#564E45",
+                   "variable":  "#26201A",
+                   "attrValue":  "#226B44",
+                   "keyword":  "#8A4C22",
+                   "function":  "#1D5E70",
+                   "className":  "#7E4820",
+                   "regex":  "#962450"
+               },
+    "wallpapers":  {
+                       "home":  {
+                                    "src":  "assets/egypt-abydos-seti-hall.jpg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.94
+                                },
+                       "chat":  {
+                                    "src":  "assets/egypt-abydos-seti-hall.jpg",
+                                    "rendering":  "auto",
+                                    "opacity":  0.22
+                                }
+                   }
+}
