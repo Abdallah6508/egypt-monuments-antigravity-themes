@@ -13,7 +13,7 @@
 Paste this prompt into any **Google Antigravity** chat:
 
 ```text
-Download and unzip https://github.com/ana829/egypt-monuments-antigravity-themes/releases/download/v2.0.0/egypt-monuments-24-themes-pack.zip, copy egypt-monuments-themes into ~/.gemini/config/plugins/, and show me how to apply an Egypt theme.
+Download and unzip https://github.com/Abdallah6508/egypt-monuments-antigravity-themes/releases/download/v2.0.0/egypt-monuments-24-themes-pack.zip, copy egypt-monuments-themes into ~/.gemini/config/plugins/, and show me how to apply an Egypt theme.
 ```
 
 ---
@@ -23,7 +23,7 @@ Download and unzip https://github.com/ana829/egypt-monuments-antigravity-themes/
 ### macOS / Linux
 ```bash
 curl -L -o egypt-monuments-24-themes-pack.zip \
-  https://github.com/ana829/egypt-monuments-antigravity-themes/releases/download/v2.0.0/egypt-monuments-24-themes-pack.zip
+  https://github.com/Abdallah6508/egypt-monuments-antigravity-themes/releases/download/v2.0.0/egypt-monuments-24-themes-pack.zip
 unzip -o egypt-monuments-24-themes-pack.zip -d egypt-pack
 mkdir -p ~/.gemini/config/plugins
 cp -r egypt-pack/egypt-monuments-themes ~/.gemini/config/plugins/
@@ -31,7 +31,7 @@ cp -r egypt-pack/egypt-monuments-themes ~/.gemini/config/plugins/
 
 ### Windows (PowerShell)
 ```powershell
-Invoke-WebRequest -Uri "https://github.com/ana829/egypt-monuments-antigravity-themes/releases/download/v2.0.0/egypt-monuments-24-themes-pack.zip" -OutFile "egypt-monuments-24-themes-pack.zip"
+Invoke-WebRequest -Uri "https://github.com/Abdallah6508/egypt-monuments-antigravity-themes/releases/download/v2.0.0/egypt-monuments-24-themes-pack.zip" -OutFile "egypt-monuments-24-themes-pack.zip"
 Expand-Archive -Path "egypt-monuments-24-themes-pack.zip" -DestinationPath "egypt-pack" -Force
 New-Item -ItemType Directory -Force -Path "$env:USERPROFILE\.gemini\config\plugins" | Out-Null
 Copy-Item -Recurse -Force "egypt-pack\egypt-monuments-themes" "$env:USERPROFILE\.gemini\config\plugins\"
